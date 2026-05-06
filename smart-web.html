@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Shivanta Interior | Bespoke Luxury & Modern Design</title>
+  <!-- Google Fonts + Font Awesome Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #ffffff;
+      color: #1a1a2e;
+      scroll-behavior: smooth;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    /* ========== HEADER / NAVBAR ========== */
+    header {
+      position: sticky;
+      top: 0;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      z-index: 1000;
+      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 0;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .logo h1 {
+      font-size: 1.8rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #c16e3a, #8b4c23);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      letter-spacing: -0.3px;
+    }
+    .logo p {
+      font-size: 0.7rem;
+      font-weight: 500;
+      color: #aa6f42;
+      letter-spacing: 1px;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 600;
+      color: #2d2d3a;
+      transition: 0.2s;
+      font-size: 0.95rem;
+    }
+    .nav-links a:hover, .nav-links a.active {
+      color: #c16e3a;
+    }
+    .nav-links i {
+      margin-right: 6px;
+      font-size: 0.85rem;
+    }
+    .btn-consult {
+      background: #c16e3a;
+      border: none;
+      padding: 10px 26px;
+      border-radius: 40px;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+      box-shadow: 0 8px 18px rgba(193, 110, 58, 0.2);
+    }
+    .btn-consult:hover {
+      background: #a2592c;
+      transform: translateY(-2px);
+    }
+
+    /* ========== BANNER / HERO ========== */
+    .banner {
+      background: linear-gradient(112deg, #fef7f0 0%, #f2e7de 100%);
+      border-radius: 0 0 48px 48px;
+      padding: 60px 0 70px;
+      margin-bottom: 20px;
+    }
+    .banner-grid {
+      display: flex;
+      align-items: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+    .banner-text {
+      flex: 1;
+    }
+    .banner-badge {
+      background: rgba(193, 110, 58, 0.12);
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #c16e3a;
+      margin-bottom: 24px;
+      letter-spacing: 0.5px;
+    }
+    .banner-text h1 {
+      font-size: 3.5rem;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 20px;
+      color: #1e1e2c;
+    }
+    .banner-text h1 span {
+      color: #c16e3a;
+      border-bottom: 3px solid #e7c9b0;
+    }
+    .banner-text p {
+      font-size: 1.1rem;
+      color: #4a4a5a;
+      margin-bottom: 32px;
+      max-width: 90%;
+    }
+    .banner-stats {
+      display: flex;
+      gap: 32px;
+      margin-top: 20px;
+    }
+    .stat-item h3 {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: #c16e3a;
+    }
+    /* modern hero image using unsplash high-res placeholder */
+    .banner-image {
+      flex: 1;
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 25px 40px -12px rgba(0,0,0,0.25);
+      transition: transform 0.3s ease;
+    }
+    .banner-image:hover {
+      transform: scale(1.01);
+    }
+    .banner-image img {
+      width: 100%;
+      height: 360px;
+      object-fit: cover;
+      display: block;
+      transition: all 0.4s;
+    }
+    /* section styles */
+    section {
+      padding: 80px 0;
+    }
+    .section-title {
+      text-align: center;
+      margin-bottom: 56px;
+    }
+    .section-title h2 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    .section-title p {
+      color: #666;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .title-accent {
+      width: 70px;
+      height: 3px;
+      background: #c16e3a;
+      margin: 16px auto 0;
+      border-radius: 4px;
+    }
+
+    /* about us with professional image */
+    .about-content {
+      display: flex;
+      gap: 48px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .about-text {
+      flex: 1;
+    }
+    .about-text h3 {
+      font-size: 1.8rem;
+      margin-bottom: 20px;
+    }
+    .about-text p {
+      color: #4e4e62;
+      margin-bottom: 20px;
+      line-height: 1.6;
+    }
+    .about-feature {
+      display: flex;
+      gap: 20px;
+      margin-top: 24px;
+    }
+    .feature-icon {
+      background: #f9ede4;
+      width: 48px;
+      height: 48px;
+      border-radius: 30px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #c16e3a;
+      font-size: 1.4rem;
+    }
+    .about-image {
+      flex: 1;
+      border-radius: 32px;
+      overflow: hidden;
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.15);
+      min-height: 340px;
+    }
+    .about-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s;
+    }
+    .about-image:hover img {
+      transform: scale(1.02);
+    }
+
+    /* products grid with real professional interior images */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 32px;
+    }
+    .product-card {
+      background: white;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 12px 28px rgba(0,0,0,0.05);
+      transition: all 0.3s ease;
+      border: 1px solid #f1e3d8;
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 24px 36px rgba(0,0,0,0.1);
+    }
+    .product-img {
+      height: 240px;
+      overflow: hidden;
+      background: #faf3ec;
+    }
+    .product-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .product-card:hover .product-img img {
+      transform: scale(1.05);
+    }
+    .product-info {
+      padding: 20px;
+    }
+    .product-info h3 {
+      font-size: 1.3rem;
+      margin-bottom: 6px;
+    }
+    .price {
+      font-weight: 700;
+      color: #c16e3a;
+      margin: 10px 0;
+      font-size: 1.2rem;
+    }
+
+    /* services grid (icons remain but clean) */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 32px;
+    }
+    .service-card {
+      background: #fefaf7;
+      padding: 32px 24px;
+      border-radius: 32px;
+      text-align: center;
+      transition: 0.2s;
+      border: 1px solid #f0e2d6;
+    }
+    .service-card i {
+      font-size: 2.8rem;
+      color: #c16e3a;
+      margin-bottom: 18px;
+    }
+    .service-card h4 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    /* contact + map section with refined image */
+    .contact-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 48px;
+      background: #fdf9f5;
+      border-radius: 48px;
+      padding: 48px;
+    }
+    .contact-form {
+      flex: 1;
+    }
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      padding: 14px 20px;
+      margin-bottom: 18px;
+      border: 1px solid #e2cfbf;
+      border-radius: 28px;
+      font-family: inherit;
+      background: white;
+    }
+    .contact-form button {
+      background: #c16e3a;
+      border: none;
+      padding: 14px 28px;
+      border-radius: 40px;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    .map-container {
+      flex: 1;
+      border-radius: 32px;
+      overflow: hidden;
+      min-height: 320px;
+      background: #ddd0c2;
+    }
+    .map-container iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* blogs section with high-end interior imagery */
+    .blogs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 32px;
+    }
+    .blog-card {
+      background: white;
+      border-radius: 28px;
+      overflow: hidden;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.03);
+      border: 1px solid #eee2d8;
+      transition: 0.2s;
+    }
+    .blog-card:hover {
+      transform: translateY(-6px);
+    }
+    .blog-img {
+      height: 200px;
+      overflow: hidden;
+    }
+    .blog-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s;
+    }
+    .blog-card:hover .blog-img img {
+      transform: scale(1.04);
+    }
+    .blog-content {
+      padding: 22px;
+    }
+    .blog-date {
+      color: #c16e3a;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    /* footer */
+    footer {
+      background: #111217;
+      color: #e4e4e8;
+      padding: 56px 0 24px;
+      margin-top: 40px;
+      border-radius: 32px 32px 0 0;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 40px;
+    }
+    .footer-col h4 {
+      color: #c16e3a;
+      margin-bottom: 20px;
+    }
+    .footer-col p, .footer-col a {
+      color: #bcbcce;
+      text-decoration: none;
+      line-height: 1.8;
+    }
+    .social-icons a {
+      color: white;
+      margin-right: 16px;
+      font-size: 1.3rem;
+      transition: color 0.2s;
+    }
+    .social-icons a:hover {
+      color: #c16e3a;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 48px;
+      border-top: 1px solid #2a2a36;
+      margin-top: 40px;
+      font-size: 0.8rem;
+    }
+    @media (max-width: 768px) {
+      .container { padding: 0 24px; }
+      .banner-text h1 { font-size: 2.3rem; }
+      .navbar { flex-direction: column; }
+      .nav-links { gap: 18px; flex-wrap: wrap; justify-content: center; }
+      .contact-wrapper { padding: 28px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">
+        <h1>शिवांता ✦ Shivanta</h1>
+        <p>INTERIOR & FURNISHING PVT. LTD.</p>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+        <li><a href="#about"><i class="fas fa-info-circle"></i> About</a></li>
+        <li><a href="#products"><i class="fas fa-couch"></i> Products</a></li>
+        <li><a href="#services"><i class="fas fa-concierge-bell"></i> Services</a></li>
+        <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        <li><a href="#blogs"><i class="fas fa-blog"></i> Blogs</a></li>
+      </ul>
+      <button class="btn-consult" id="consultTop">Get Free Quote</button>
+    </div>
+  </div>
+</header>
+
+<!-- ========== BANNER with high-res modern interior image ========== -->
+<section id="home" class="banner">
+  <div class="container">
+    <div class="banner-grid">
+      <div class="banner-text">
+        <div class="banner-badge"><i class="fas fa-star-of-life"></i> Since 2012 — Award Winning Studio</div>
+        <h1>Where <span>elegance</span> meets <span>functionality</span></h1>
+        <p>Shivanta Interior & Furnishing crafts bespoke interiors, premium furniture & turnkey solutions for modern homes and offices.</p>
+        <div class="banner-stats">
+          <div class="stat-item"><h3>500+</h3><p>Projects Done</p></div>
+          <div class="stat-item"><h3>120+</h3><p>Happy Teams</p></div>
+          <div class="stat-item"><h3>98%</h3><p>Client Retention</p></div>
+        </div>
+        <div style="margin-top: 28px;"><button class="btn-consult" id="exploreMore">Explore Portfolio →</button></div>
+      </div>
+      <div class="banner-image">
+        <img src="https://plus.unsplash.com/premium_photo-1661962950719-7dfa9d62a0b6?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Luxury living room interior">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT US with professional workspace image ========== -->
+<section id="about">
+  <div class="container">
+    <div class="section-title">
+      <h2>About Shivanta Interiors</h2>
+      <p>Design-led innovation with craftsmanship at heart</p>
+      <div class="title-accent"></div>
+    </div>
+    <div class="about-content">
+      <div class="about-text">
+        <h3>We turn empty spaces into soulful stories.</h3>
+        <p>Shivanta Interior & Furnishing Pvt. Ltd. is a premier design-build firm known for blending timeless Indian aesthetics with modern minimalism. Our team of architects, interior designers, and master artisans work closely to deliver high-end residential and commercial spaces.</p>
+        <div class="about-feature">
+          <div class="feature-icon"><i class="fas fa-pencil-ruler"></i></div>
+          <div><strong>End-to-end solutions</strong><br>Concept, material sourcing, execution & handover.</div>
+        </div>
+        <div class="about-feature">
+          <div class="feature-icon"><i class="fas fa-tree"></i></div>
+          <div><strong>Sustainable & premium</strong><br>Eco-friendly materials, German hardware, solid wood.</div>
+        </div>
+      </div>
+      <div class="about-image">
+        <img src="team.jpeg" alt="">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PRODUCTS with premium product photography ========== -->
+<section id="products" style="background: #fefaf7;">
+  <div class="container">
+    <div class="section-title">
+      <h2>Signature Collection</h2>
+      <p>Handpicked furniture & decor that define luxury</p>
+      <div class="title-accent"></div>
+    </div>
+    <div class="products-grid" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- ========== SERVICES ========== -->
+<section id="services">
+  <div class="container">
+    <div class="section-title">
+      <h2>What We Offer</h2>
+      <p>Comprehensive interior services under one roof</p>
+      <div class="title-accent"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card"><i class="fas fa-drafting-compass"></i><h4>Modular Kitchen</h4><p>German fittings, marine ply, soft-close & smart storage</p></div>
+      <div class="service-card"><i class="fas fa-bed"></i><h4>Wardrobe Design</h4><p>Customized walk-in / sliding / hinged wardrobes</p></div>
+      <div class="service-card"><i class="fas fa-couch"></i><h4>Living Room</h4><p>Sofas, TV units, accent walls, and lighting decor</p></div>
+      <div class="service-card"><i class="fas fa-building"></i><h4>Office Interiors</h4><p>Ergonomic workstations, cabins & collaborative zones</p></div>
+      <div class="service-card"><i class="fas fa-palette"></i><h4>Turnkey Projects</h4><p>Complete interior contracting from layout to handover</p></div>
+      <div class="service-card"><i class="fas fa-lightbulb"></i><h4>Lighting & Decor</h4><p>Smart lighting, false ceiling, wall art & accessories</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT US + MAP ========== -->
+<section id="contact" style="background: #fff6f0;">
+  <div class="container">
+    <div class="section-title">
+      <h2>Let's Create Magic Together</h2>
+      <p>Reach out for a free consultation or site visit</p>
+      <div class="title-accent"></div>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-form">
+        <input type="text" placeholder="Your Name" id="contactName">
+        <input type="email" placeholder="Email Address" id="contactEmail">
+        <input type="text" placeholder="Phone Number" id="contactPhone">
+        <textarea rows="3" placeholder="Tell us about your project..." id="contactMsg"></textarea>
+        <button id="sendMsgBtn">Send Message <i class="fas fa-arrow-right"></i></button>
+      </div>
+      <div class="map-container">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.042003415491!2d77.60886997476115!3d12.972579487305975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf0b2b5c6c8d2e4a!2sBangalore%20BTM%20Layout!5e0!3m2!1sen!2sin!4v1712345678901!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== BLOGS with rich interior images ========== -->
+<section id="blogs">
+  <div class="container">
+    <div class="section-title">
+      <h2>Latest from Our Journal</h2>
+      <p>Design inspiration, tips & interior trends</p>
+      <div class="title-accent"></div>
+    </div>
+    <div class="blogs-grid" id="blogGrid"></div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3 style="color:#c16e3a;">Shivanta Interior</h3>
+        <p>Crafting exquisite interiors with passion & precision. Redefining modern Indian living.</p>
+        <div class="social-icons" style="margin-top: 20px;">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-pinterest"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <p><a href="#home">Home</a></p>
+        <p><a href="#about">About Us</a></p>
+        <p><a href="#products">Products</a></p>
+        <p><a href="#services">Services</a></p>
+        <p><a href="#blogs">Blogs</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <p><i class="fas fa-map-marker-alt"></i> Kathmandu, Nepal</p>
+        <p><i class="fas fa-phone-alt"></i> 984-9854843</p>
+        <p><i class="fas fa-envelope"></i> info@shivantainterior.com</p>
+      </div>
+      <div class="footer-col">
+        <h4>Business Hours</h4>
+        <p>Mon - Sat: 10:00 AM - 7:00 PM</p>
+        <p>Sunday: By Appointment</p>
+      </div>
+    </div>
+    <div class="copyright">
+      © 2025 Shivanta Interior & Furnishing Pvt. Ltd. — All Rights Reserved. | <i class="fas fa-heart" style="color:#c16e3a;"></i> Design that lasts.
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Products with professional photography (high-res unsplash/pexels styled)
+  const products = [
+    { id: 1, name: "Verona Modular Sofa", price: "₹89,999", img: "sofa.jpeg?auto", desc: "Velvet upholstery + solid wood frame" },
+    { id: 2, name: "Oakwood Dining Set", price: "₹1,24,500", img: "Dining.jpeg?auto", desc: "6-seater with marble top option" },
+    { id: 3, name: "Elysian Bed with Storage", price: "₹1,10,000", img: "bed.jpeg?auto", desc: "Hydraulic lift & premium fabric" },
+    { id: 4, name: "Aura Modular Kitchen", price: "₹2,40,000", img: "kichen.jpeg", desc: "Soft-close, modular accessories" },
+    { id: 5, name: "Urban Study Desk", price: "₹32,999", img: "studyTable.jpeg", desc: "Engineered wood with cable management" },
+    { id: 6, name: "Royal Wardrobe", price: "₹1,85,000", img: "sliding.jpeg", desc: "Sliding mirrored wardrobe" }
+  ];
+
+  function renderProducts() {
+    const grid = document.getElementById("productGrid");
+    if(!grid) return;
+    grid.innerHTML = "";
+    products.forEach(p => {
+      const card = document.createElement("div");
+      card.className = "product-card";
+      card.innerHTML = `
+        <div class="product-img"><img src="${p.img}" alt="${p.name}" loading="lazy"></div>
+        <div class="product-info">
+          <h3>${p.name}</h3>
+          <p style="color:#6c6c7c; font-size:0.8rem;">Signature Series</p>
+          <p style="margin:8px 0;">${p.desc}</p>
+          <div class="price">${p.price}</div>
+          <button class="btn-consult enquire-btn" data-pname="${p.name}" style="width:100%; background:#c16e3a;">Enquire Now</button>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+    document.querySelectorAll(".enquire-btn").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        alert(`✨ Thank you for interest in ${btn.getAttribute("data-pname")}! Our design consultant will contact you soon.`);
+      });
+    });
+  }
+
+  // Blogs with modern interior visuals
+  const blogs = [
+    { title: "10 Living Room Trends 2025", date: "March 12, 2025", excerpt: "Biophilic designs, curved sofas and warm minimalism.", img: "https://images.pexels.com/photos/1571459/pexels-photo-1571459.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=2" },
+    { title: "Modular Kitchen vs Carpenter", date: "Feb 28, 2025", excerpt: "Cost, durability & time — which one wins?", img: "k-vs-c.jpeg" },
+    { title: "Lighting Secrets for Small Spaces", date: "Feb 10, 2025", excerpt: "Layered lighting transforms any compact home.", img: "space.jpeg?auto" }
+  ];
+  function renderBlogs() {
+    const blogContainer = document.getElementById("blogGrid");
+    if(!blogContainer) return;
+    blogContainer.innerHTML = "";
+    blogs.forEach(blog => {
+      const card = document.createElement("div");
+      card.className = "blog-card";
+      card.innerHTML = `
+        <div class="blog-img"><img src="${blog.img}" alt="${blog.title}" loading="lazy"></div>
+        <div class="blog-content">
+          <div class="blog-date">${blog.date}</div>
+          <h3>${blog.title}</h3>
+          <p>${blog.excerpt}</p>
+          <a href="#" style="color:#c16e3a; font-weight:600; text-decoration:none; display:inline-block; margin-top:8px;">Read more →</a>
+        </div>
+      `;
+      blogContainer.appendChild(card);
+    });
+  }
+
+  // smooth interactions + contact alerts
+  function setupEvents() {
+    const consultBtn = document.getElementById("consultTop");
+    if(consultBtn) consultBtn.addEventListener("click", () => alert("📞 Request a callback! Call +91 98765 43210 or fill the contact form."));
+    const exploreBtn = document.getElementById("exploreMore");
+    if(exploreBtn) exploreBtn.addEventListener("click", () => document.getElementById("products")?.scrollIntoView({behavior:"smooth"}));
+    const sendBtn = document.getElementById("sendMsgBtn");
+    if(sendBtn) sendBtn.addEventListener("click", () => {
+      const name = document.getElementById("contactName")?.value;
+      if(name && name.trim() !== "") alert(`🙏 Thanks ${name}! Our interior expert will get back within 24hrs.`);
+      else alert("Please fill your name & details. We'll contact you soon!");
+    });
+    // smooth scroll navigation
+    document.querySelectorAll(".nav-links a").forEach(link => {
+      link.addEventListener("click", function(e) {
+        const href = this.getAttribute("href");
+        if(href && href !== "#" && href.startsWith("#")) {
+          e.preventDefault();
+          const target = document.querySelector(href);
+          if(target) target.scrollIntoView({ behavior: "smooth" });
+        }
+      });
+    });
+  }
+
+  renderProducts();
+  renderBlogs();
+  setupEvents();
+</script>
+
+    <!-- WhatsApp Floating Button -->
+<a href="https://wa.me/9779849854843" 
+   class="whatsapp-float" 
+   target="_blank"
+   aria-label="Chat on WhatsApp">
+   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
+        alt="WhatsApp" />
+</a>
+
+<style>
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 55px;
+    height: 55px;
+    background-color: #25D366;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+}
+
+.whatsapp-float img {
+    width: 30px;
+    height: 30px;
+}
+</style>
+
+
+</body>
+</html>
